@@ -11,12 +11,12 @@ Each project includes its source code and live demo.
 
 | Project Name | Tech Stack | Live Demo | Source Code |
 |-------------|-----------|-----------|-------------|
-| Auth Service | Node.js, PostgreSQL, JWT | https://auth-service.vercel.app | https://github.com/yourname/auth-service |
-| E-Commerce API | Node.js, Drizzle, PostgreSQL | https://ecommerce-api.onrender.com | https://github.com/yourname/ecommerce-api |
+| my-notes | bun, hono, PostgreSQL, supabase | [https://auth-service.vercel.app](https://note-box-ivory.vercel.app/) | https://github.com/yourname/auth-service |
+<!--| E-Commerce API | Node.js, Drizzle, PostgreSQL | https://ecommerce-api.onrender.com | https://github.com/yourname/ecommerce-api |-->
 
 ---
 
-### 🔹 Frontend Projects
+<!-- ### 🔹 Frontend Projects
 
 | Project Name | Tech Stack | Live Demo | Source Code |
 |-------------|-----------|-----------|-------------|
@@ -33,6 +33,7 @@ Each project includes its source code and live demo.
 | Payment Service | Render | https://payment-service.onrender.com |
 
 ---
+-->
 
 ## 🛠 Deployment Platforms Used
 
@@ -46,8 +47,8 @@ Each project includes its source code and live demo.
 
 - **Name:** Sujith  
 - **Role:** MERN Stack Developer  
-- **GitHub:** https://github.com/yourname  
-- **LinkedIn:** https://linkedin.com/in/yourname  
+- **GitHub:** https://github.com/sujithx1  
+- **LinkedIn:** https://linkedin.com/in/sujithc-dev  
 
 ---
 
